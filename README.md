@@ -65,3 +65,9 @@ flutter test
 
 The test suite covers the home/search flow, the article bottom sheet, and phone
 viewport layouts for each screen.
+
+## Demo
+
+A short screen recording of the app running: search, the article preview sheet, and the full article view.
+
+[Watch the demo](news_demo.mp4)
